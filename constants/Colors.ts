@@ -1,26 +1,31 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
+export const Brand = {
+  primary: '#a374ff',
+  hover: '#b996ff',
+  glow: '#8b5cf6',
+  success: '#22c55e',
+  warning: '#f59e0b',
+  danger: '#ef4444',
+};
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
-
-export const Colors = {
+export default {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    text: '#1e1b2e',
+    muted: '#737180',
+    background: '#f7f6fc',
+    card: '#ffffff',
+    border: 'rgba(163, 116, 255, 0.22)',
+    tint: Brand.glow,
+    tabIconDefault: '#94a3b8',
+    tabIconSelected: Brand.glow,
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    text: '#e2e8f0',
+    muted: '#8f91a3',
+    background: '#0b0b14',
+    card: '#12121f',
+    border: 'rgba(163, 116, 255, 0.18)',
+    tint: Brand.primary,
+    tabIconDefault: '#64748b',
+    tabIconSelected: Brand.primary,
   },
 };
